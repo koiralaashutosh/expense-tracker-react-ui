@@ -1,5 +1,7 @@
-# Expense Tracker UI (React)
+# Expense Tracker React UI
 
-This project shows a simple user interface for an Expense Tracker using React. Last week, four backend routes were created to add income, add expense, delete a transaction, and get all transactions. Based on those features, this UI displays forms for adding income and expenses and a list of all transactions in one place.
+Last week, backend controllers were created for adding income, adding expense, deleting a transaction, and getting all transactions. This week, a simple React frontend interface is built to represent those features visually.
 
-The interface is built in a very basic way using a single App.tsx file with manually written data. Income and expense items are shown with different colors so they are easy to recognize, and each transaction includes a delete button to represent the delete feature. This project focuses only on layout and visual representation, not database or backend connection.
+The UI is created in App.tsx using basic React JSX and inline styling. It includes sections for Add Income, Add Expense, and All Transactions, where sample static data is shown to demonstrate how the backend controllers will appear in the frontend.
+
+This project fulfills the Week 6 requirement of building React components such as navbar, cards, and lists and creating basic UI screens using dummy data in a Vite React setup.
